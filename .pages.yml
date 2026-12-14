@@ -1,0 +1,57 @@
+media:
+  input: img
+  output: img
+
+content:
+  - name: contenido
+    label: Contenido del sitio
+    type: file
+    path: content.json
+    fields:
+      - name: hero
+        label: Portada principal
+        type: object
+        fields:
+          - name: fondo
+            label: Foto de fondo de la portada
+            type: image
+          - name: titulo
+            label: Título de la portada
+            type: string
+          - name: subtitulo
+            label: Subtítulo de la portada
+            type: text
+
+      - name: fondoSecciones
+        label: Foto de fondo de las secciones (Balón)
+        type: image
+
+      - name: entrenadores
+        label: Cuerpo Técnico (Entrenadores)
+        type: object
+        list: true
+        fields:
+          - name: nombre
+            label: Nombre
+            type: string
+          - name: rol
+            label: Cargo o Rol
+            type: string
+          - name: foto
+            label: Fotografía
+            type: image
+
+      - name: noticias
+        label: Noticias del Club
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: Título de la noticia
+            type: string
+          - name: contenido
+            label: Texto de la noticia
+            type: text
+          - name: fecha
+            label: Fecha
+            type: date

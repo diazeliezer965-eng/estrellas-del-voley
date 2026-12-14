@@ -1,0 +1,37 @@
+{
+  "hero": {
+    "fondo": "img/hero-bg.jpg",
+    "titulo": "Forma parte de las Estrellas del Voley",
+    "subtitulo": "Pasión, técnica y excelencia deportiva en el corazón de Camaguán. Formación integral y alto rendimiento para todas las edades en el Gimnasio Rosa Osorio."
+  },
+  "fondoSecciones": "img/fondo-secciones.jpg",
+  "entrenadores": [
+    {
+      "nombre": "Angel Diaz",
+      "rol": "Director Técnico",
+      "foto": "img/angel-diaz.jpg"
+    },
+    {
+      "nombre": "Nuris Mendoza",
+      "rol": "Entrenadora",
+      "foto": "img/nuris-mendoza.jpg"
+    },
+    {
+      "nombre": "Diego Diaz",
+      "rol": "Preparador Físico",
+      "foto": "img/diego-diaz.jpg"
+    },
+    {
+      "nombre": "Luis Navarrete",
+      "rol": "Entrenador de Base",
+      "foto": "img/luis-navarrete.jpg"
+    }
+  ],
+  "noticias": [
+    {
+      "titulo": "Inscripciones abiertas",
+      "contenido": "Ya están abiertas las inscripciones para la temporada 2025.",
+      "fecha": "2025-01-15"
+    }
+  ]
+}
