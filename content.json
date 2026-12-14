@@ -27,11 +27,26 @@
       "foto": "img/luis-navarrete.jpg"
     }
   ],
+  "galeria": [
+    {
+      "foto": "img/foto1.jpg",
+      "titulo": "Entrenamiento en el Rosa Osorio"
+    },
+    {
+      "foto": "img/foto2.jpg",
+      "titulo": "Acción en la cancha"
+    },
+    {
+      "foto": "img/foto3.jpg",
+      "titulo": "Familia Estrellas del Voley"
+    }
+  ],
   "noticias": [
     {
       "titulo": "Inscripciones abiertas",
       "contenido": "Ya están abiertas las inscripciones para la temporada 2025.",
-      "fecha": "2025-01-15"
+      "fecha": "2025-01-15",
+      "imagen": ""
     }
   ]
 }

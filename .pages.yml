@@ -41,6 +41,18 @@ content:
             label: Fotografía
             type: image
 
+      - name: galeria
+        label: Galería del Club
+        type: object
+        list: true
+        fields:
+          - name: foto
+            label: Fotografía
+            type: image
+          - name: titulo
+            label: Descripción de la foto
+            type: string
+
       - name: noticias
         label: Noticias del Club
         type: object
@@ -55,3 +67,6 @@ content:
           - name: fecha
             label: Fecha
             type: date
+          - name: imagen
+            label: Imagen de la noticia (opcional)
+            type: image
