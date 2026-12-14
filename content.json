@@ -29,23 +29,43 @@
   ],
   "galeria": [
     {
-      "foto": "img/foto1.jpg",
-      "titulo": "Entrenamiento en el Rosa Osorio"
+      "foto": "img/galeria1.jpg",
+      "titulo": "Juventud Estrellas del Voley"
     },
     {
-      "foto": "img/foto2.jpg",
-      "titulo": "Acción en la cancha"
+      "foto": "img/galeria2.jpg",
+      "titulo": "Dobles y compañerismo en la cancha"
     },
     {
-      "foto": "img/foto3.jpg",
-      "titulo": "Familia Estrellas del Voley"
+      "foto": "img/galeria3.jpg",
+      "titulo": "Trabajo en equipo y buena energía"
+    },
+    {
+      "foto": "img/galeria4.jpg",
+      "titulo": "Entrenamiento en arena"
+    },
+    {
+      "foto": "img/galeria5.jpg",
+      "titulo": "Grupo de atletas en la cancha"
+    },
+    {
+      "foto": "img/galeria6.jpg",
+      "titulo": "Familia Estrellas del Voley en el gimnasio"
+    },
+    {
+      "foto": "img/galeria7.jpg",
+      "titulo": "Sonrisas del club"
+    },
+    {
+      "foto": "img/galeria8.jpg",
+      "titulo": "Práctica en arena con el profe"
     }
   ],
   "noticias": [
     {
       "titulo": "Inscripciones abiertas",
-      "contenido": "Ya están abiertas las inscripciones para la temporada 2025.",
-      "fecha": "2025-01-15",
+      "contenido": "Ya están abiertas las inscripciones para la nueva temporada en el Gimnasio Rosa Osorio.",
+      "fecha": "2026-12-14",
       "imagen": ""
     }
   ]
